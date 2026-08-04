@@ -10,6 +10,7 @@ Welcome to the authoritative documentation for **DocSphere** / **EKOS (Enterpris
 | :--- | :--- | :--- |
 | **00** | [Project Overview](00-Project-Overview.md) | Vision, Scope, Technology Stack, Repository Hierarchy |
 | **01** | [Architecture](01-Architecture.md) | High-Level Architecture, ASST Layer, Hybrid Retrieval, C4 Models |
+| **🖼️** | [Architecture Diagrams](Architecture-Diagrams.md) | Complete Visual Diagram Suite (C4 L1/L2, Sequence, Data Flow, Domain, State Machine, Deployment, Observability) |
 | **02** | [Product](02-Product.md) | Capabilities, Feature Inventory, Limitations, Personas |
 | **03** | [Codebase](03-Codebase.md) | Package Index, Folder Structure, Module Responsibilities |
 | **04** | [AI Platform](04-AI-Platform.md) | Agent Framework, LLM Gateway Router, Prompt Manager |
