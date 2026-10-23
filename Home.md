@@ -30,3 +30,4 @@ Welcome to the authoritative documentation for **DocSphere** / **EKOS (Enterpris
 | **18** | [Release Notes](18-Release-Notes.md) | Version 1.0.0 Production Release Notes |
 | **19** | [Glossary](19-Glossary.md) | Terminology, Ontology Definitions, Identifier Prefixes |
 | **20** | [Repository Index](20-Repository-Index.md) | Searchable Module, API, Service, and Document Index |
+| **21** | [Use Cases and Business Benefits](21-Use-Cases-and-Business-Benefits.md) | Enterprise Use Cases, Key Capabilities, KPIs, and ROI Matrix |
